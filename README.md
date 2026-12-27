@@ -2,13 +2,22 @@
 
 # Dara Joukar
 
-**Software engineer focused on native Windows applications, shell integration, and bidirectional (RTL) text and layout.**
+**Full-stack software engineer specializing in .NET, web platforms and data-driven systems.**
 
-C# / .NET · Rust · JavaScript
+I design, build and maintain software across the full lifecycle, from architecture and database design to security, performance and production support.
 
 [Email](mailto:dara.joukar@gmail.com) · [Telegram](https://t.me/darajoukar) · [فارسی](#فارسی)
 
 </div>
+
+## Expertise
+
+- **Languages:** C#, TypeScript, JavaScript, SQL, Rust, C++
+- **Back end:** ASP.NET Core, REST APIs, Entity Framework Core, authentication and access control
+- **Front end:** React, Next.js, Razor Pages, Tailwind CSS, responsive and right-to-left interfaces
+- **Data:** SQL Server, PostgreSQL, data modeling, query optimization
+- **Quality and delivery:** automated testing, GitHub Actions, application security, performance tuning
+- **AI-assisted engineering:** coding agents in development, code review and testing
 
 ## Selected work
 
@@ -36,7 +45,18 @@ More than 50 merged pull requests in Rust desktop apps, most of them in two proj
 
 ## فارسی
 
-**مهندس نرم‌افزار با تمرکز بر برنامه‌های بومی ویندوز، یکپارچه‌سازی با پوسته‌ی سیستم‌عامل، و متن و چیدمان دوجهته (راست‌به‌چپ).**
+**مهندس نرم‌افزار فول‌استک، متخصص در دات‌نت، پلتفرم‌های وب و سامانه‌های داده‌محور.**
+
+طراحی، توسعه و نگهداری نرم‌افزار در تمام چرخه‌ی عمر آن؛ از معماری و طراحی پایگاه داده تا امنیت، کارایی و پشتیبانی در محیط عملیاتی.
+
+### تخصص‌ها
+
+- **زبان‌ها:** <span dir="ltr">C#, TypeScript, JavaScript, SQL, Rust, C++</span>
+- **بک‌اند:** <span dir="ltr">ASP.NET Core, REST API, Entity Framework Core</span>، احراز هویت و کنترل دسترسی
+- **فرانت‌اند:** <span dir="ltr">React, Next.js, Razor Pages, Tailwind CSS</span>، رابط‌های واکنش‌گرا و راست‌به‌چپ
+- **داده:** <span dir="ltr">SQL Server, PostgreSQL</span>، مدل‌سازی داده و بهینه‌سازی پرس‌وجو
+- **کیفیت و تحویل:** تست خودکار، GitHub Actions، امنیت نرم‌افزار و بهینه‌سازی کارایی
+- **مهندسی به کمک هوش مصنوعی:** استفاده از عامل‌های کدنویس در توسعه، بازبینی کد و تست
 
 ### پروژه‌ها
 
