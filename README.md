@@ -2,7 +2,7 @@
 
 # Dara Joukar
 
-**Software engineer. I build Windows desktop tools and right-to-left interfaces.**
+**Software engineer focused on native Windows applications, shell integration, and bidirectional (RTL) text and layout.**
 
 C# / .NET · Rust · JavaScript
 
@@ -36,7 +36,7 @@ More than 50 merged pull requests in Rust desktop apps, most of them in two proj
 
 ## فارسی
 
-**مهندس نرم‌افزار هستم و ابزارهای دسکتاپ ویندوز و رابط‌های راست‌به‌چپ می‌سازم.**
+**مهندس نرم‌افزار با تمرکز بر برنامه‌های بومی ویندوز، یکپارچه‌سازی با پوسته‌ی سیستم‌عامل، و متن و چیدمان دوجهته (راست‌به‌چپ).**
 
 ### پروژه‌ها
 
